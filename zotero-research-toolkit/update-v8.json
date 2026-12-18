@@ -3,9 +3,9 @@
     "research-toolkit-v8@niklas.se": {
       "updates": [
         {
-          "version": "4.75.3",
+          "version": "4.75.4",
           "update_link": "https://raw.githubusercontent.com/The37thInsight/zotero-toolkit-updates/main/zotero-research-toolkit/research-toolkit-latest.xpi",
-          "update_hash": "sha256:2ad2811a21b6afb513228f557fd22b5ce5f8d3bfc55228432c1da1f6a794b5e5",
+          "update_hash": "sha256:9a38ba2a3b9bdcf53efa50ddad46d835b4d7cf8fb29bc6b6b9c7325a4a2e98aa",
           "applications": {
             "zotero": {
               "strict_min_version": "7.999",
